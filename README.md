@@ -4,8 +4,8 @@ Server-side Fabric mod. Keeps two plain text files in a `P_Logger/` folder
 in the server directory: a rolling **player activity log** and a
 **last-seen history** of every player that ever joined.
 
-Current build: **A0.1.0** (alpha), MC **26.3** only. Build from source with
-`./gradlew build` inside `26.3/`.
+Current build: **A0.1.1** (alpha), MC **26.4** only. Build from source with
+`./gradlew build` inside `26.4/`.
 
 **Server-side only** - players do not need the mod, vanilla clients can
 join as normal.

@@ -1,6 +1,6 @@
 # Smart Player Logger - Detailed Guide
 
-A server-side Fabric mod for MC 26.3. See the [README](../README.md) for the
+A server-side Fabric mod for MC 26.4. See the [README](../README.md) for the
 file formats and config table; this page covers behavior in detail.
 
 ## Installation
@@ -60,5 +60,5 @@ half-written file.
 
 ## Building
 
-`./gradlew build` inside `26.3/` with JDK 25. If Gradle does not pick up JDK 25 on its own, set
+`./gradlew build` inside `26.4/` with JDK 25. If Gradle does not pick up JDK 25 on its own, set
 `org.gradle.java.home` in your user-level `~/.gradle/gradle.properties`.
