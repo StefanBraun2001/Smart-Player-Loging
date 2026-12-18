@@ -1,6 +1,6 @@
 # Smart Player Logger - Detailed Guide
 
-A server-side Fabric mod for MC 26.4. See the [README](../README.md) for the
+A server-side Fabric mod for MC 26.4 and 26.4.1. See the [README](../README.md) for the
 file formats and config table; this page covers behavior in detail.
 
 ## Installation
